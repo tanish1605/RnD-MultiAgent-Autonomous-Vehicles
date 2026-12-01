@@ -8,7 +8,6 @@ This repository holds **Phase 1: Foundation & Perception**: lane detection,
 traffic-sign detection and localisation, LiDAR obstacle detection, semantic
 segmentation, a process watchdog, and the tools used to build and evaluate them.
 
-> Department of Electrical Engineering, IIT Bombay — R&D project.
 
 ---
 
